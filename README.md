@@ -5,7 +5,7 @@
   Product & Tech Enthusiast
   
 - 🔭 I’m currently doing some research for my own Personal AI .
-- 🌱 I’m currently learning :email: Event Driven & LLM (Focus on [NLP](https://web.stanford.edu/~jurafsky/slp3/ed3bookaug20_2024.pdf))
+- 🌱 I’m currently learning :email: Event Driven & LLM (Focus on Agent & Automation)
 - 👯 I’m looking to collaborate on any social impact projects.
 - 📫 How to reach me: :email: hi@maxxoto.dev  <img src='https://raw.githubusercontent.com/Maxxoto/Maxxoto/master/telegram.svg' height='20'> @Maxxoto
 - ⚡ Fun fact: I love to eat and to travel :heart:
